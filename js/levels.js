@@ -64,6 +64,37 @@ export const LEVELS = [
       'POWER', 'WHEEL', 'PHONE', 'SIGNAL', 'AVENUE', 'CORNER', 'CITY', 'TAXI',
     ],
   },
+  {
+    id: 3,
+    name: 'Forest Survival',
+    subtitle: 'Dense Forest',
+    difficulty: 'Medium',
+    targetObstacles: 20,
+    speed: 255,
+    spawnInterval: 2.25,
+    minSpawnInterval: 1.6,
+    consecutiveChance: 0.3,
+    theme: {
+      skyTop: '#064e3b',
+      skyBottom: '#10b981',
+      hillFar: '#065f46',
+      hillNear: '#047857',
+      ground: '#14532d',
+      groundLine: '#34d399',
+      accent: '#10b981',
+      previewGradient: 'linear-gradient(135deg, #064e3b, #10b981)',
+    },
+    obstacleTypes: [
+      { type: 'log', width: 64, height: 42, pattern: 'roll' },
+      { type: 'branch', width: 72, height: 28, pattern: 'fall', yOffset: -110 },
+      { type: 'rock', width: 58, height: 50, pattern: 'bob' },
+    ],
+    words: [
+      'FOREST', 'NATURE', 'BRANCH', 'ANIMAL', 'FLOWER', 'JUNGLE', 'TIMBER', 'CANOPY',
+      'SHADOW', 'RIVER', 'MEADOW', 'CREEK', 'FERNS', 'PINECONE', 'WILDLIFE', 'MOSSY',
+      'BREEZE', 'LEAVES', 'TRAIL', 'OWL', 'HUNTER', 'SPRUCE', 'ROOTS', 'GROVE',
+    ],
+  },
 ];
 
 export function getLevelById(id) {
