@@ -1,0 +1,6 @@
+/* Responsive layout adjustments */
+@media (max-width: 768px) {
+  .app-shell {
+    padding: 0;
+  }
+}
