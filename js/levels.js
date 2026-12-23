@@ -158,6 +158,40 @@ export const LEVELS = [
       'STARGATE', 'VELOCITY', 'HORIZON', 'MOMENTUM', 'GLIDING', 'WINDMILLS',
     ],
   },
+  {
+    id: 6,
+    name: 'Final Typing Master',
+    subtitle: 'Futuristic Neon City',
+    difficulty: 'Expert',
+    targetObstacles: 35,
+    speed: 350,
+    spawnInterval: 1.85,
+    minSpawnInterval: 1.25,
+    consecutiveChance: 0.45,
+    hasBossFinale: true,
+    bossWord: 'CHAMPIONSHIP',
+    theme: {
+      skyTop: '#090014',
+      skyBottom: '#2e1065',
+      hillFar: '#4c1d95',
+      hillNear: '#1e1b4b',
+      ground: '#090014',
+      groundLine: '#ec4899',
+      accent: '#ec4899',
+      previewGradient: 'linear-gradient(135deg, #090014, #ec4899, #38bdf8)',
+    },
+    obstacleTypes: [
+      { type: 'laser', width: 32, height: 86, pattern: 'static' },
+      { type: 'drone', width: 58, height: 42, pattern: 'fly', yOffset: -95 },
+      { type: 'spike', width: 64, height: 48, pattern: 'static' },
+      { type: 'barrier', width: 64, height: 54, pattern: 'bob' },
+    ],
+    words: [
+      'PROGRAMMING', 'INTELLIGENCE', 'TECHNOLOGY', 'CHAMPIONSHIP', 'DEVELOPMENT',
+      'ALGORITHM', 'CYBERNETICS', 'APPLICATION', 'ENGINEERING', 'ARCHITECTURE',
+      'PERFORMANCE', 'INTERACTIVE', 'ACCELERATION', 'REVOLUTION', 'MASTERPIECE',
+    ],
+  },
 ];
 
 export function getLevelById(id) {
