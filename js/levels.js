@@ -33,6 +33,37 @@ export const LEVELS = [
       'JUMP', 'FAST', 'PLAY', 'GOOD', 'HOME', 'ROAD', 'PARK', 'LAKE', 'FISH', 'BELL',
     ],
   },
+  {
+    id: 2,
+    name: 'City Dash',
+    subtitle: 'Modern City Streets',
+    difficulty: 'Easy',
+    targetObstacles: 15,
+    speed: 220,
+    spawnInterval: 2.5,
+    minSpawnInterval: 1.85,
+    consecutiveChance: 0.25,
+    theme: {
+      skyTop: '#1e3a8a',
+      skyBottom: '#60a5fa',
+      hillFar: '#334155',
+      hillNear: '#1e293b',
+      ground: '#0f172a',
+      groundLine: '#f59e0b',
+      accent: '#f59e0b',
+      previewGradient: 'linear-gradient(135deg, #1e3a8a, #f59e0b)',
+    },
+    obstacleTypes: [
+      { type: 'roadblock', width: 64, height: 52, pattern: 'static' },
+      { type: 'barrier', width: 60, height: 50, pattern: 'static' },
+      { type: 'box', width: 54, height: 52, pattern: 'bob' },
+    ],
+    words: [
+      'TRAIN', 'HOUSE', 'LIGHT', 'STREET', 'BRIDGE', 'METRO', 'TOWER', 'CLOCK',
+      'DRIVE', 'SPEED', 'BLOCK', 'CROSS', 'TRACK', 'GLASS', 'STORE', 'MUSIC',
+      'POWER', 'WHEEL', 'PHONE', 'SIGNAL', 'AVENUE', 'CORNER', 'CITY', 'TAXI',
+    ],
+  },
 ];
 
 export function getLevelById(id) {
