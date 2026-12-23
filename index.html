@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <title>TYPING RUNNER</title>
   <link rel="stylesheet" href="css/style.css" />
   <link rel="stylesheet" href="css/game.css" />
@@ -10,11 +10,111 @@
 </head>
 <body>
   <div id="app" class="app-shell">
-    <main id="game-root" aria-label="Typing Runner Game">
-      <h1 class="app-title">TYPING RUNNER</h1>
-      <p class="app-subtitle">Initializing game engine...</p>
-    </main>
+    <!-- Canvas Background Layer -->
+    <canvas id="game-canvas" aria-label="Typing Runner Canvas"></canvas>
+
+    <!-- Main Menu Screen -->
+    <section id="screen-menu" class="screen screen-active" aria-label="Main Menu">
+      <div class="menu-card glass-panel">
+        <div class="brand-badge">6 LEVELS &bull; ARCADE TYPING</div>
+        <h1 class="game-title">TYPING <span>RUNNER</span></h1>
+        <p class="game-tagline">Type fast. Clear obstacles. Outrun every world.</p>
+
+        <div class="menu-runner-preview" aria-hidden="true">
+          <div class="runner-dot"></div>
+          <div class="runner-track"></div>
+        </div>
+
+        <div class="menu-actions">
+          <button id="btn-play" class="btn btn-primary btn-lg" type="button">Play</button>
+          <button id="btn-levels" class="btn btn-secondary" type="button">Level Select</button>
+          <div class="menu-row">
+            <button id="btn-howto" class="btn btn-ghost" type="button">How to Play</button>
+            <button id="btn-highscores" class="btn btn-ghost" type="button">High Scores</button>
+          </div>
+          <div class="menu-row">
+            <button id="btn-settings" class="btn btn-ghost" type="button">Settings</button>
+            <button id="btn-sound-toggle" class="btn btn-ghost" type="button" aria-pressed="true">Sound: ON</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Level Selection Screen -->
+    <section id="screen-levels" class="screen" aria-label="Level Selection">
+      <div class="modal-panel glass-panel modal-wide">
+        <div class="panel-header">
+          <h2>Select Level</h2>
+          <button class="btn btn-ghost btn-sm" data-nav="menu" type="button">Back</button>
+        </div>
+        <div id="levels-grid" class="levels-grid"></div>
+      </div>
+    </section>
+
+    <!-- How To Play Screen -->
+    <section id="screen-howto" class="screen" aria-label="How to Play">
+      <div class="modal-panel glass-panel">
+        <div class="panel-header">
+          <h2>How to Play</h2>
+          <button class="btn btn-ghost btn-sm" data-nav="menu" type="button">Back</button>
+        </div>
+        <div class="howto-content">
+          <div class="howto-item">
+            <span class="howto-key">A–Z</span>
+            <p>Type the word displayed above the approaching obstacle. Each correct letter highlights green.</p>
+          </div>
+          <div class="howto-item">
+            <span class="howto-key">Space</span>
+            <p>Jump over gaps and airborne hazards in advanced levels.</p>
+          </div>
+          <div class="howto-item">
+            <span class="howto-key">P / Esc</span>
+            <p>Pause or resume your run at any time.</p>
+          </div>
+          <div class="howto-item">
+            <span class="howto-key">3 Lives</span>
+            <p>Missing a word before collision costs 1 life. Clear all obstacles to unlock the next level!</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- High Scores Screen -->
+    <section id="screen-highscores" class="screen" aria-label="High Scores">
+      <div class="modal-panel glass-panel">
+        <div class="panel-header">
+          <h2>High Scores</h2>
+          <button class="btn btn-ghost btn-sm" data-nav="menu" type="button">Back</button>
+        </div>
+        <div id="highscores-list" class="highscores-list"></div>
+      </div>
+    </section>
+
+    <!-- Settings Screen -->
+    <section id="screen-settings" class="screen" aria-label="Settings">
+      <div class="modal-panel glass-panel">
+        <div class="panel-header">
+          <h2>Settings</h2>
+          <button class="btn btn-ghost btn-sm" data-nav="menu" type="button">Back</button>
+        </div>
+        <div class="settings-list">
+          <label class="setting-row">
+            <span>Sound Effects (SFX)</span>
+            <input id="toggle-sfx" type="checkbox" checked />
+          </label>
+          <label class="setting-row">
+            <span>Background Music</span>
+            <input id="toggle-music" type="checkbox" checked />
+          </label>
+          <button id="btn-reset-progress" class="btn btn-danger btn-sm" type="button">Reset Saved Progress</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gameplay HUD (populated in later milestones) -->
+    <section id="screen-game" class="screen screen-hud" aria-label="Gameplay"></section>
   </div>
+
   <script type="module" src="js/main.js"></script>
 </body>
 </html>

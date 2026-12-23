@@ -1,6 +1,9 @@
 /**
  * Typing Runner - Application Entry Point
  */
+import { UIManager } from './ui.js';
+
 document.addEventListener('DOMContentLoaded', () => {
-  console.log('Typing Runner initialized.');
+  const ui = new UIManager();
+  ui.showScreen('menu');
 });
