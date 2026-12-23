@@ -127,6 +127,37 @@ export const LEVELS = [
       'DROUGHT', 'GOLDEN', 'SOLITUDE', 'HEATWAVE', 'SANDSTONE', 'EXPEDITION',
     ],
   },
+  {
+    id: 5,
+    name: 'Sky Runner',
+    subtitle: 'Floating Sky Islands',
+    difficulty: 'Very Hard',
+    targetObstacles: 30,
+    speed: 315,
+    spawnInterval: 1.95,
+    minSpawnInterval: 1.35,
+    consecutiveChance: 0.4,
+    theme: {
+      skyTop: '#312e81',
+      skyBottom: '#818cf8',
+      hillFar: '#4f46e5',
+      hillNear: '#6366f1',
+      ground: '#1e1b4b',
+      groundLine: '#c4b5fd',
+      accent: '#a78bfa',
+      previewGradient: 'linear-gradient(135deg, #312e81, #a78bfa)',
+    },
+    obstacleTypes: [
+      { type: 'bird', width: 64, height: 42, pattern: 'fly', yOffset: -90 },
+      { type: 'barrier', width: 64, height: 50, pattern: 'bob', yOffset: -30 },
+      { type: 'rock', width: 58, height: 52, pattern: 'roll' },
+    ],
+    words: [
+      'CHALLENGE', 'KEYBOARD', 'LIGHTNING', 'WONDERFUL', 'CHAMPIONS', 'SKYLINE',
+      'CLOUDLESS', 'AIRBORNE', 'ELEVATION', 'ALTITUDE', 'ATMOSPHERE', 'SUNBEAM',
+      'STARGATE', 'VELOCITY', 'HORIZON', 'MOMENTUM', 'GLIDING', 'WINDMILLS',
+    ],
+  },
 ];
 
 export function getLevelById(id) {
