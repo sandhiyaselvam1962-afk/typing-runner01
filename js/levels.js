@@ -95,6 +95,38 @@ export const LEVELS = [
       'BREEZE', 'LEAVES', 'TRAIL', 'OWL', 'HUNTER', 'SPRUCE', 'ROOTS', 'GROVE',
     ],
   },
+  {
+    id: 4,
+    name: 'Desert Challenge',
+    subtitle: 'Scorching Dunes',
+    difficulty: 'Hard',
+    targetObstacles: 25,
+    speed: 285,
+    spawnInterval: 2.1,
+    minSpawnInterval: 1.45,
+    consecutiveChance: 0.35,
+    hasSandstorm: true,
+    theme: {
+      skyTop: '#9a3412',
+      skyBottom: '#fbbf24',
+      hillFar: '#d97706',
+      hillNear: '#b45309',
+      ground: '#92400e',
+      groundLine: '#fde68a',
+      accent: '#f59e0b',
+      previewGradient: 'linear-gradient(135deg, #9a3412, #fbbf24)',
+    },
+    obstacleTypes: [
+      { type: 'spike', width: 62, height: 46, pattern: 'static' },
+      { type: 'boulder', width: 58, height: 58, pattern: 'roll' },
+      { type: 'barrier', width: 64, height: 50, pattern: 'bob' },
+    ],
+    words: [
+      'DESERT', 'SANDSTORM', 'JOURNEY', 'ADVENTURE', 'SUNSHINE', 'PYRAMID', 'OASIS',
+      'MIRAGE', 'SCORPION', 'CANYON', 'HORIZON', 'NOMAD', 'CACTUS', 'CARAVAN',
+      'DROUGHT', 'GOLDEN', 'SOLITUDE', 'HEATWAVE', 'SANDSTONE', 'EXPEDITION',
+    ],
+  },
 ];
 
 export function getLevelById(id) {
